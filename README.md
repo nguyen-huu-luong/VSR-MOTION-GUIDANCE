@@ -128,4 +128,4 @@ Key training details:
 
 ## Acknowledgments
 
-This project builds on [STAR](https://github.com/NJU-PCALab/STAR) (ICCV 2025), [DGAF-VSR](https://github.com/DGAF-VSR), and [STCDiT](https://github.com/STCDiT). The OGWM design follows DGAF-VSR; the Gaussian-weighted tiling blender is adapted from STCDiT. Optical flow estimation uses [RAFT](https://github.com/princeton-vl/RAFT).
+This project builds on [STAR](https://github.com/NJU-PCALab/STAR) (ICCV 2025), [DGAF-VSR](https://github.com/tszssong/DGAF-VSR), and [STCDiT](https://github.com/JyChen9811/STCDiT). The OGWM design follows DGAF-VSR; the Gaussian-weighted tiling blender is adapted from STCDiT. Optical flow estimation uses [RAFT](https://github.com/princeton-vl/RAFT).
